@@ -411,7 +411,8 @@ def map_row(row, mls_tokens):
     has_mls = lambda u: any(t.lower() in u.lower() for t in mls_tokens)
     sources = [s.strip() for s in str(row["sources"]).split("|") if s.strip().startswith("http")]
     sources = [s for s in sources if not has_mls(s)]
-    url = row["url"] if row["url"] and not has_mls(row["url"]) else (sources[0] if sources else "")
+    # Listing Link is the only public url. A blank cell stays blank: never fill from Sources.
+    url = public_listing_url(row["url"], mls_tokens)
     facts = " · ".join(p.strip() for p in str(row["facts"]).split("/") if p.strip())
     logged = iso_date(row["logged"])
     # lastChecked = newest date in the Verification Status (e.g. "Verified Active (rechecked) 2026-10-30"), else Date Logged
@@ -573,6 +574,23 @@ MLS_TEXT_RE = re.compile(r"(?:\b(?:OneKey|CCAR|Alaska|under)\s+)?\b[A-Za-z]*MLS[
 MLS_SERVICE_RE = re.compile(r"(\b[Tt]he\s+|\b[Aa]n?\s+)?\b(?:(?:Northern Great Lakes|OneKey|Bright|Canopy|Stellar)\s+)?"
                             r"(?:[A-Z]{0,6}|[A-Z][a-z]+)MLS\b(?:\s+(?:copy|listing|record|data|sheet))?")
 MLS_URL_RES = [re.compile(r"mls[-_/=](?:[a-z]+/)?([A-Za-z]{0,4}\d{5,})", re.I), re.compile(r"/([A-Z]{2}\d{6,})/")]
+# Public Listing Link may never be a portal or MLS-ID URL. Sources are not a fallback.
+LISTING_PORTAL_RE = re.compile(r"zillow|redfin|trulia|coldwellbankerhomes|realtor\.com", re.I)
+
+
+def public_listing_url(url, mls_tokens=()):
+    """Return url if it is safe to emit as the public Listing Link; otherwise ''."""
+    u = (url or "").strip()
+    if not u.startswith("https://"):
+        return ""
+    if LISTING_PORTAL_RE.search(u):
+        return ""
+    if any(rx.search(u) for rx in MLS_URL_RES):
+        return ""
+    if any(len(t) >= 5 and t.lower() in u.lower() for t in mls_tokens):
+        return ""
+    return u
+
 
 
 def _strings(o):
@@ -1088,12 +1106,15 @@ def apply_sheet_wins(listings, sites):
             continue
         for fk, sk in SHEET_WINS:
             v = d[sk]
+            if fk == "url":
+                if v and any(rx.search(v) for rx in MLS_URL_RES):
+                    errs.append(f"{l['id']}: sheet Listing Link carries an MLS number"); continue
+                if v and not public_listing_url(v):
+                    v = ""  # portal or non-https: never emit in the public listing link
             if v == "" and fk in SHEET_BLANK_KEEPS:
                 continue
             if v == "" and fk in ("price", "address") and l.get("collection") == "archive":
                 continue   # Archive rows: P / Q / street address may be blank; keep "Not for sale" / the town
-            if fk == "url" and v and any(rx.search(v) for rx in MLS_URL_RES):
-                errs.append(f"{l['id']}: sheet Listing Link carries an MLS number"); continue
             if l.get(fk) != v:
                 drift.append({"id": l["id"], "field": fk, "derived": l.get(fk), "sheet": v})
                 l[fk] = v
