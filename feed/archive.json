@@ -1,7 +1,7 @@
 {
- "version": 17,
+ "version": 18,
  "schema_version": 3,
- "generated_at": "2026-12-04T20:57:15Z",
+ "generated_at": "2026-12-04T21:00:19Z",
  "geo_attribution": "Geocoding: OpenStreetMap Nominatim, (c) OpenStreetMap contributors, ODbL",
  "enums_ext": {
   "grade": [
@@ -149,7 +149,7 @@
  "feed_url": "https://grymmdupp.github.io/twisted-deeds-feed/feed/archive.json",
  "core_feed_url": "https://grymmdupp.github.io/twisted-deeds-feed/feed/listings.json",
  "source": "Twisted Deeds ARCHIVE shelf, FREE PREVIEW LAYER ONLY. Verified dark-history places that are NOT for sale. Town-precision rows carry no street address or exact pin; neighborhood/township rows are an area (offset center + circle_mi or outline), never the site. Published by scripts/publish_archive.py.",
- "content_hash": "cdff158958126da995a8d6113bb7a3581892478f3fb69bb5ff20f1dfd3329786",
+ "content_hash": "744922eacaf182f43b36a19707441a961e9c9d117e959055e7e271366712463e",
  "listings": [
   {
    "id": "moon-river-brewing-company",
@@ -5930,19 +5930,6 @@
      "image_type": "own",
      "rights": "permission",
      "caption": "The Haller Fountain's Galatea lit at night (Sept. 2017).",
-     "era": "current"
-    },
-    {
-     "id": "haller-fountain-port-townsend-own1",
-     "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/haller-fountain-port-townsend/01-2bd38b7739.jpg",
-     "source": "https://grymmdupp.github.io/td-preview-a5a9cac0db14d3fb/#/album/port-townsend-wa",
-     "credit": "Gussy & Grymm / Twisted History Tours",
-     "author": "Gussy & Grymm",
-     "license": "Photo © Twisted History Tours, used with permission",
-     "license_url": "",
-     "image_type": "own",
-     "rights": "permission",
-     "caption": "The fountain at dusk, with Water Street behind (Mar. 2019).",
      "era": "current"
     }
    ],
