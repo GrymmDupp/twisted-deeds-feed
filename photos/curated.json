@@ -1446,5 +1446,48 @@
       "source": "https://commons.wikimedia.org/wiki/File:Detroit_August_2025_05_(Ransom_Gillis_House).jpg",
       "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/ransom-gillis-house/01-9453abdb6a.jpg"
     }
+  ],
+  "first-congregational-battle-creek": [
+    {
+      "author": "rossograph",
+      "caption": "First Congregational Church of Battle Creek (1907 Neo-classical sanctuary).",
+      "credit": "rossograph, CC BY-SA 4.0, via Wikimedia Commons",
+      "era": "current",
+      "id": "first-congregational-battle-creek-c1",
+      "image_type": "cc",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rights": "cc",
+      "source": "https://commons.wikimedia.org/wiki/File:Independent_Congregational_Church.jpg",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/first-congregational-battle-creek/01-7a5f848292.jpg"
+    }
+  ],
+  "skillagalee-gravelly": [
+    {
+      "author": "U.S. Coast Guard",
+      "caption": "Skillagalee Island Light Station on Ile Aux Galets, Lake Michigan.",
+      "credit": "U.S. Coast Guard, Public domain, via Wikimedia Commons",
+      "era": "historic",
+      "id": "skillagalee-gravelly-c1",
+      "image_type": "public-domain",
+      "license": "Public domain",
+      "license_url": "",
+      "rights": "public-domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Ileauxgalets.JPG",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/skillagalee-gravelly/01-5df94c5e37.jpg"
+    },
+    {
+      "author": "U.S. Coast Guard",
+      "caption": "Gravelly Shoal Light, Lake Huron.",
+      "credit": "U.S. Coast Guard, Public domain, via Wikimedia Commons",
+      "era": "historic",
+      "id": "skillagalee-gravelly-c2",
+      "image_type": "public-domain",
+      "license": "Public domain",
+      "license_url": "",
+      "rights": "public-domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Gravellyshoal.JPG",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/skillagalee-gravelly/02-6ff4a3550d.jpg"
+    }
   ]
 }
