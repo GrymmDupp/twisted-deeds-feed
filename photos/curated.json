@@ -1489,5 +1489,65 @@
       "source": "https://commons.wikimedia.org/wiki/File:Gravellyshoal.JPG",
       "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/skillagalee-gravelly/02-6ff4a3550d.jpg"
     }
+  ],
+  "hotel-elliott-astoria": [
+    {
+      "id": "hotel-elliott-astoria-c1",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/hotel-elliott-astoria/01-f7a3474aaa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hotel_Elliott,_Astoria,_Oregon.JPG",
+      "credit": "Another Believer, CC BY-SA 3.0, via Wikimedia Commons",
+      "author": "Another Believer",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_type": "cc",
+      "rights": "cc",
+      "caption": "Hotel Elliott, Astoria, Oregon (2011)",
+      "era": "current"
+    }
+  ],
+  "old-clatsop-county-jail-astoria": [
+    {
+      "id": "old-clatsop-county-jail-astoria-c1",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/old-clatsop-county-jail-astoria/01-10c35de076.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Clatsop_County_jail_-_Astoria_Oregon.jpg",
+      "credit": "Ian Poellet, CC BY-SA 3.0, via Wikimedia Commons",
+      "author": "Ian Poellet",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_type": "cc",
+      "rights": "cc",
+      "caption": "Old Clatsop County Jail, Astoria, Oregon (2010)",
+      "era": "current"
+    }
+  ],
+  "flavel-house-museum-astoria": [
+    {
+      "id": "flavel-house-museum-astoria-c1",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/flavel-house-museum-astoria/01-de645ba9b3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flavel_House_(Astoria,_Oregon).jpg",
+      "credit": "Visitor7, CC BY-SA 3.0, via Wikimedia Commons",
+      "author": "Visitor7",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_type": "cc",
+      "rights": "cc",
+      "caption": "Flavel House Museum, Astoria, Oregon (2011)",
+      "era": "current"
+    }
+  ],
+  "clatsop-county-courthouse-astoria": [
+    {
+      "id": "clatsop-county-courthouse-astoria-c1",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/clatsop-county-courthouse-astoria/01-f51b1e72bf.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Clatsop_County_Courthouse_1_(Astoria,_Oregon).jpg",
+      "credit": "Visitor7, CC BY-SA 3.0, via Wikimedia Commons",
+      "author": "Visitor7",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_type": "cc",
+      "rights": "cc",
+      "caption": "Clatsop County Courthouse, Astoria, Oregon (2011)",
+      "era": "current"
+    }
   ]
 }
