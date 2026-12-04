@@ -1,7 +1,7 @@
 {
- "version": 13,
+ "version": 14,
  "schema_version": 3,
- "generated_at": "2026-12-04T18:31:19Z",
+ "generated_at": "2026-12-04T19:29:20Z",
  "geo_attribution": "Geocoding: OpenStreetMap Nominatim, (c) OpenStreetMap contributors, ODbL",
  "enums_ext": {
   "grade": [
@@ -144,12 +144,12 @@
    }
   ]
  },
- "count": 105,
+ "count": 106,
  "collection": "archive",
  "feed_url": "https://grymmdupp.github.io/twisted-deeds-feed/feed/archive.json",
  "core_feed_url": "https://grymmdupp.github.io/twisted-deeds-feed/feed/listings.json",
  "source": "Twisted Deeds ARCHIVE shelf, FREE PREVIEW LAYER ONLY. Verified dark-history places that are NOT for sale. Town-precision rows carry no street address or exact pin; neighborhood/township rows are an area (offset center + circle_mi or outline), never the site. Published by scripts/publish_archive.py.",
- "content_hash": "c619be7d6ffb7af02d1924c8b5ba6546d3da6901dfcd5e66a505952e2ef713c7",
+ "content_hash": "76c19a1c23d96f7fa7311a0f8c92cafd98a5974569d8ab14c9da93296a88c136",
  "listings": [
   {
    "id": "moon-river-brewing-company",
@@ -5273,6 +5273,49 @@
    "lore": false,
    "lat": 44.414381,
    "lon": -103.511509,
+   "geo_precision": "address",
+   "geo_source": "Archive scout (public record)",
+   "collection": "archive",
+   "shelf": "archive"
+  },
+  {
+   "id": "garnet-ghost-town",
+   "name": "Garnet Ghost Town",
+   "grade": "story",
+   "layer": "heritage",
+   "kind": "commercial",
+   "tier": 2,
+   "storyCategory": "heritage",
+   "address": "Garnet Ghost Town, Garnet Range Road (BLM), Granite County, MT",
+   "place": "Garnet, Granite County, MT",
+   "price": "Not for sale",
+   "status": "Archive",
+   "url": "",
+   "summary": "A gold-camp town in the Garnet Range east of Missoula: a stamp mill and the 1896 Nancy Hanks strike built a town of nearly 1,000 with thirteen saloons. A fire on October 1, 1912 took the business district and the mines gave out; the National Register district is run by the BLM today. Reported hauntings at Kelly's Saloon and the Wells Hotel are claims, not records.",
+   "facts": "",
+   "loreTeaser": "A mining camp with thirteen saloons, a hotel that opened with an all-night ball and a 1912 fire that left three buildings standing.",
+   "images": [
+    {
+     "id": "garnet-ghost-town-c1",
+     "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/garnet-ghost-town/01-60e5684eac.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:Wells_Hotel,_Garnet_Ghost_Town,_Montana.jpg",
+     "credit": "John Manard, CC BY-SA 2.0, via Wikimedia Commons",
+     "author": "John Manard",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "image_type": "cc",
+     "rights": "cc",
+     "caption": "The J.K. Wells Hotel, Garnet Ghost Town, Montana (2019)",
+     "era": "current"
+    }
+   ],
+   "priority": 20,
+   "logged": "2026-12-04",
+   "lastChecked": "2026-12-04",
+   "dossier": false,
+   "lore": true,
+   "lat": 46.82528,
+   "lon": -113.33889,
    "geo_precision": "address",
    "geo_source": "Archive scout (public record)",
    "collection": "archive",
