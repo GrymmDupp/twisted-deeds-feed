@@ -1,7 +1,7 @@
 {
- "version": 11,
+ "version": 12,
  "schema_version": 3,
- "generated_at": "2026-12-04T17:51:43Z",
+ "generated_at": "2026-12-04T18:18:42Z",
  "geo_attribution": "Geocoding: OpenStreetMap Nominatim, (c) OpenStreetMap contributors, ODbL",
  "enums_ext": {
   "grade": [
@@ -144,12 +144,12 @@
    }
   ]
  },
- "count": 100,
+ "count": 102,
  "collection": "archive",
  "feed_url": "https://grymmdupp.github.io/twisted-deeds-feed/feed/archive.json",
  "core_feed_url": "https://grymmdupp.github.io/twisted-deeds-feed/feed/listings.json",
  "source": "Twisted Deeds ARCHIVE shelf, FREE PREVIEW LAYER ONLY. Verified dark-history places that are NOT for sale. Town-precision rows carry no street address or exact pin; neighborhood/township rows are an area (offset center + circle_mi or outline), never the site. Published by scripts/publish_archive.py.",
- "content_hash": "f31c4c4a9c757f9ce94ce98ed0b022a38c919decf1a12f8e2d85aaaf7370416f",
+ "content_hash": "46d6993898cdaf06b2e2f7213ed722f8d5ae6c86120241a09b4acc35a96c8181",
  "listings": [
   {
    "id": "moon-river-brewing-company",
@@ -5085,6 +5085,83 @@
    "geo_source": "Archive scout (public record)",
    "collection": "archive",
    "shelf": "archive"
+  },
+  {
+   "id": "astoria-column",
+   "name": "Astoria Column",
+   "grade": "story",
+   "layer": "heritage",
+   "kind": "commercial",
+   "tier": 2,
+   "storyCategory": "heritage",
+   "address": "1 Coxcomb Drive, Astoria, OR 97103",
+   "place": "Astoria, Clatsop County, OR",
+   "price": "Not for sale",
+   "status": "Archive",
+   "url": "",
+   "summary": "A 125-foot concrete column on Coxcomb Hill, dedicated July 22, 1926, as the Great Northern Railway's crowning historical marker, with a 525-foot sgraffito frieze by Attilio Pusterla. Listed on the National Register in 1974 and repeatedly restored as coastal weather wore the plaster away. Our sources do not report it as a haunted site.",
+   "facts": "",
+   "loreTeaser": "The first sgraffito-decorated monumental column in the country, paid for largely by Vincent Astor, looking out over the Columbia bar.",
+   "images": [
+    {
+     "id": "astoria-column-c1",
+     "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/astoria-column/01-4bcc7cf0cb.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:Astoria_Column_1_(Astoria,_Oregon).jpg",
+     "credit": "Visitor7, CC BY-SA 3.0, via Wikimedia Commons",
+     "author": "Visitor7",
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "image_type": "cc",
+     "rights": "cc",
+     "caption": "Astoria Column, Astoria, Oregon (2011)",
+     "era": "current"
+    }
+   ],
+   "priority": 20,
+   "logged": "2026-12-04",
+   "lastChecked": "2026-12-04",
+   "dossier": false,
+   "lore": false,
+   "lat": 46.18131,
+   "lon": -123.81758,
+   "geo_precision": "address",
+   "geo_source": "Archive scout (public record)",
+   "collection": "archive",
+   "shelf": "archive"
+  },
+  {
+   "id": "goonies-house-astoria",
+   "name": "The Goonies House (Walsh family house)",
+   "grade": "story",
+   "layer": "attraction",
+   "kind": "house",
+   "tier": 2,
+   "storyCategory": "attraction",
+   "address": "Astoria, Clatsop County, OR",
+   "place": "Astoria, Clatsop County, OR",
+   "price": "Not for sale",
+   "status": "Archive",
+   "url": "",
+   "summary": "A private hillside house in Astoria's Uppertown, used as the Walsh family home in the 1985 film The Goonies. It is not a museum. After the film's 30th anniversary, huge crowds led the homeowner and the city to tell fans to stay away. Visitors are asked not to go up to the house. No street address is published here.",
+   "facts": "",
+   "loreTeaser": "A movie-famous private home, and a long public fight over tourists at a family's door.",
+   "images": [],
+   "priority": 20,
+   "logged": "2026-12-04",
+   "lastChecked": "2026-12-04",
+   "dossier": false,
+   "lore": false,
+   "lat": 46.190429,
+   "lon": -123.807285,
+   "geo_precision": "neighborhood",
+   "geo_source": "Neighborhood circle (offset center, not the house; Archive privacy rule)",
+   "collection": "archive",
+   "shelf": "archive",
+   "roadOnly": true,
+   "area": "Uppertown, Astoria",
+   "circle_mi": 0.25,
+   "privateHome": true,
+   "radiusM": 201.2
   }
  ]
 }

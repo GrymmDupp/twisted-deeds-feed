@@ -1549,5 +1549,20 @@
       "caption": "Clatsop County Courthouse, Astoria, Oregon (2011)",
       "era": "current"
     }
+  ],
+  "astoria-column": [
+    {
+      "id": "astoria-column-c1",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/astoria-column/01-4bcc7cf0cb.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Astoria_Column_1_(Astoria,_Oregon).jpg",
+      "credit": "Visitor7, CC BY-SA 3.0, via Wikimedia Commons",
+      "author": "Visitor7",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_type": "cc",
+      "rights": "cc",
+      "caption": "Astoria Column, Astoria, Oregon (2011)",
+      "era": "current"
+    }
   ]
 }
