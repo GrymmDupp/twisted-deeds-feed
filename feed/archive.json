@@ -1,7 +1,7 @@
 {
- "version": 15,
+ "version": 16,
  "schema_version": 3,
- "generated_at": "2026-12-04T19:57:02Z",
+ "generated_at": "2026-12-04T20:44:31Z",
  "geo_attribution": "Geocoding: OpenStreetMap Nominatim, (c) OpenStreetMap contributors, ODbL",
  "enums_ext": {
   "grade": [
@@ -149,7 +149,7 @@
  "feed_url": "https://grymmdupp.github.io/twisted-deeds-feed/feed/archive.json",
  "core_feed_url": "https://grymmdupp.github.io/twisted-deeds-feed/feed/listings.json",
  "source": "Twisted Deeds ARCHIVE shelf, FREE PREVIEW LAYER ONLY. Verified dark-history places that are NOT for sale. Town-precision rows carry no street address or exact pin; neighborhood/township rows are an area (offset center + circle_mi or outline), never the site. Published by scripts/publish_archive.py.",
- "content_hash": "70238f5d37b685b1db5251747885eed928b770f9990313bf1b515a1476ddf94e",
+ "content_hash": "b7ddcdc8d8b3e4d69470241edd252053d5cd64bcaad1368c59ccfc576c274955",
  "listings": [
   {
    "id": "moon-river-brewing-company",
@@ -1096,6 +1096,19 @@
    "facts": "",
    "loreTeaser": "An 1889 waterfront building with a Prohibition-era brothel past, a sheriff's raid, and guests who report a woman in blue.",
    "images": [
+    {
+     "id": "palace-hotel-port-townsend-own0",
+     "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/palace-hotel-port-townsend/00-602573c56b.jpg",
+     "source": "https://grymmdupp.github.io/td-preview-a5a9cac0db14d3fb/#/album/port-townsend-wa",
+     "credit": "Gussy & Grymm / Twisted History Tours",
+     "author": "Gussy & Grymm",
+     "license": "Photo © Twisted History Tours, used with permission",
+     "license_url": "",
+     "image_type": "own",
+     "rights": "permission",
+     "caption": "The Palace Hotel entrance on Water Street, with hanging flower baskets and the 'Palace Hotel Lobby' door sign (2019).",
+     "era": "current"
+    },
     {
      "id": "palace-hotel-port-townsend-c1",
      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/palace-hotel-port-townsend/01-a93d9b0c31.jpg",

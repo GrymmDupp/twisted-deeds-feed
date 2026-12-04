@@ -35,7 +35,7 @@ ILLUS_MANIFEST = os.path.join(ILLUS_DIR, "manifest.json")              # {id: il
 REAL_TYPES = ("listing", "alt-listing", "public-domain", "cc")
 BROWSER_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 BOT_UA = "twisted-deeds-feed/1.0 (+https://github.com/GrymmDupp/twisted-deeds-feed; photo credits)"
-IMAGE_TYPES = ("listing", "alt-listing", "public-domain", "cc", "illustration")
+IMAGE_TYPES = ("listing", "alt-listing", "public-domain", "cc", "illustration", "own")
 RIGHTS_FOR = {"listing": "hotlink", "alt-listing": "hotlink", "public-domain": "public-domain", "cc": "cc", "illustration": "illustration"}
 
 BLOCKED = {"zillow.com": "Zillow blocks automated access and its terms forbid scraping",

@@ -203,8 +203,8 @@ SAMPLE_RIGHTS = {"permission", "cleared"}          # broker/press "reference" im
 # with a credit and a link back to the page they came from (never rehosted); public-domain / CC photos are
 # downloaded into photos/ with licence + author. News photos are never used.
 PHOTO_IMAGE_KEYS = {"id", "era", "caption", "url", "source", "credit", "image_type", "rights", "author", "license", "license_url"}
-PHOTO_RIGHTS = {"hotlink", "public-domain", "cc", "illustration"}
-IMAGE_TYPES = {"listing", "alt-listing", "public-domain", "cc", "illustration"}
+PHOTO_RIGHTS = {"hotlink", "public-domain", "cc", "illustration", "permission"}
+IMAGE_TYPES = {"listing", "alt-listing", "public-domain", "cc", "illustration", "own"}   # "own" = Gussy & Grymm / Twisted History Tours photos, rights "permission" (t394u)
 PHOTO_BASE_URL = "https://grymmdupp.github.io/twisted-deeds-feed/photos/"
 
 
