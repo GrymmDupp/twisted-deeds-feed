@@ -1564,5 +1564,35 @@
       "caption": "Astoria Column, Astoria, Oregon (2011)",
       "era": "current"
     }
+  ],
+  "the-hotel-sturgis": [
+    {
+      "id": "the-hotel-sturgis-c1",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/the-hotel-sturgis/01-18bcee8902.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Hotel_Sturgis_-_Sturgis_-_South_Dakota.jpg",
+      "credit": "Tony Webster, CC BY 2.0, via Wikimedia Commons",
+      "author": "Tony Webster",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "image_type": "cc",
+      "rights": "cc",
+      "caption": "The Hotel Sturgis, Sturgis, South Dakota (2022)",
+      "era": "current"
+    }
+  ],
+  "knuckle-saloon-sturgis": [
+    {
+      "id": "knuckle-saloon-sturgis-c1",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/knuckle-saloon-sturgis/01-d711eb5688.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Knuckle_Saloon_-_Bar_in_Sturgis_-_South_Dakota_-_Budweiser_(52202526062).jpg",
+      "credit": "Tony Webster, CC BY 2.0, via Wikimedia Commons",
+      "author": "Tony Webster",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "image_type": "cc",
+      "rights": "cc",
+      "caption": "The Knuckle Saloon, Sturgis, South Dakota (2022)",
+      "era": "current"
+    }
   ]
 }
