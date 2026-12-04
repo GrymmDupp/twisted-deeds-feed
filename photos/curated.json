@@ -1401,5 +1401,50 @@
       "caption": "Frank Furness - Cape May, NJ - Emlen Physick House (9.4)",
       "era": "historic"
     }
+  ],
+  "first-baptist-jackson": [
+    {
+      "author": "kennethaw88",
+      "caption": "The First Baptist Church, located at 201 S Jackson St, Jackson, MI.",
+      "credit": "kennethaw88, CC BY 4.0, via Wikimedia Commons",
+      "era": "current",
+      "id": "first-baptist-jackson-c1",
+      "image_type": "cc",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "rights": "cc",
+      "source": "https://commons.wikimedia.org/wiki/File:First_Baptist_Church_Jackson_MI.jpg",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/first-baptist-jackson/01-b80538472f.jpg"
+    }
+  ],
+  "trinity-episcopal-detroit": [
+    {
+      "author": "Andrew Jameson",
+      "caption": "Trinity Episcopal Church (MLK and Trumbull), Detroit, MI.",
+      "credit": "Andrew Jameson, CC BY-SA 3.0, via Wikimedia Commons",
+      "era": "current",
+      "id": "trinity-episcopal-detroit-c1",
+      "image_type": "cc",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "rights": "cc",
+      "source": "https://commons.wikimedia.org/wiki/File:Trinity_Episcopal_Church_Detroit.jpg",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/trinity-episcopal-detroit/01-e4e085bedb.jpg"
+    }
+  ],
+  "ransom-gillis-house": [
+    {
+      "author": "Michael Barera",
+      "caption": "The Ransom Gillis House in Detroit, Michigan.",
+      "credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+      "era": "current",
+      "id": "ransom-gillis-house-c1",
+      "image_type": "cc",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "rights": "cc",
+      "source": "https://commons.wikimedia.org/wiki/File:Detroit_August_2025_05_(Ransom_Gillis_House).jpg",
+      "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/ransom-gillis-house/01-9453abdb6a.jpg"
+    }
   ]
 }
