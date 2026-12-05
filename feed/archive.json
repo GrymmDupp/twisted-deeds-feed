@@ -1,7 +1,7 @@
 {
- "version": 18,
+ "version": 19,
  "schema_version": 3,
- "generated_at": "2026-12-04T21:00:19Z",
+ "generated_at": "2026-12-05T01:22:08Z",
  "geo_attribution": "Geocoding: OpenStreetMap Nominatim, (c) OpenStreetMap contributors, ODbL",
  "enums_ext": {
   "grade": [
@@ -144,12 +144,12 @@
    }
   ]
  },
- "count": 122,
+ "count": 123,
  "collection": "archive",
  "feed_url": "https://grymmdupp.github.io/twisted-deeds-feed/feed/archive.json",
  "core_feed_url": "https://grymmdupp.github.io/twisted-deeds-feed/feed/listings.json",
  "source": "Twisted Deeds ARCHIVE shelf, FREE PREVIEW LAYER ONLY. Verified dark-history places that are NOT for sale. Town-precision rows carry no street address or exact pin; neighborhood/township rows are an area (offset center + circle_mi or outline), never the site. Published by scripts/publish_archive.py.",
- "content_hash": "744922eacaf182f43b36a19707441a961e9c9d117e959055e7e271366712463e",
+ "content_hash": "21f3a2cad68de32e2ee73b5a87cf44a5a81e3f17fbf7d3d3d29515b335751a46",
  "listings": [
   {
    "id": "moon-river-brewing-company",
@@ -6095,6 +6095,49 @@
    "lore": true,
    "lat": 48.13517,
    "lon": -122.76527,
+   "geo_precision": "address",
+   "geo_source": "Archive scout (public record)",
+   "collection": "archive",
+   "shelf": "archive"
+  },
+  {
+   "id": "darksyde-acres",
+   "name": "DarkSyde Acres Haunted House",
+   "grade": "story",
+   "layer": "spectral",
+   "kind": "commercial",
+   "tier": 2,
+   "storyCategory": "folklore",
+   "address": "11375 Rowe Road, Jonesville, MI 49250",
+   "place": "Jonesville (Scipio Township), Hillsdale County, MI",
+   "price": "Not for sale",
+   "status": "Archive",
+   "url": "",
+   "summary": "A former hog farm on Rowe Road in Scipio Township, opened as a haunt in 2008 and billed as its 19th year in 2026. Rob Johnson of BodyBag Entertainment built it around live actors and hand-built sets. Twisted Midway Productions (Gussy & Grymm) provides the midway entertainment, by their own account.",
+   "facts": "",
+   "loreTeaser": "A former Hillsdale County hog farm, now five walk-throughs on one ticket, whose ghost stories are told as claims.",
+   "images": [
+    {
+     "id": "darksyde-acres-official0",
+     "url": "https://grymmdupp.github.io/twisted-deeds-feed/photos/darksyde-acres/00-dd37be055d.jpg",
+     "source": "https://darksydeacres.com/wp-content/uploads/2026/09/dsa-fall-back.jpg",
+     "credit": "DarkSyde Acres",
+     "author": "DarkSyde Acres",
+     "license": "Official DarkSyde Acres image, used with permission",
+     "license_url": "",
+     "image_type": "illustration",
+     "rights": "permission",
+     "caption": "Official 2026 promotional art of the weathered house facade at DarkSyde Acres, with the venue's logo.",
+     "era": "current"
+    }
+   ],
+   "priority": 20,
+   "logged": "2026-12-04",
+   "lastChecked": "2026-12-04",
+   "dossier": false,
+   "lore": true,
+   "lat": 42.064072,
+   "lon": -84.627216,
    "geo_precision": "address",
    "geo_source": "Archive scout (public record)",
    "collection": "archive",
